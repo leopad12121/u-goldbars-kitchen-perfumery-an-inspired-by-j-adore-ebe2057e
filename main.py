@@ -17,8 +17,9 @@ from pathlib import Path
 # cosmetic-grade materials plus a filter-and-rest step.
 RECIPE = (
     "J'adore-inspired kitchen perfume, an original blend (not the "
-    "formula), one 30g bottle. Cosmetic-grade oils/absolutes, in "
-    "grams — Top: pear 0.3, melon 0.2, magnolia 0.2, peach 0.2, "
+    "formula), one 30g bottle. Cosmetic-grade oils/absolutes, "
+    "weighed in grams on a 0.01g scale — Top: pear 0.3, melon "
+    "0.2, magnolia 0.2, peach 0.2, "
     "mandarin 0.2, bergamot 0.3. Heart: jasmine 0.5, "
     "lily-of-the-valley 0.4, tuberose 0.3, freesia 0.2, rose 0.3, "
     "orchid 0.2, plum 0.2, violet 0.1. Base: musk 0.4, vanilla "
